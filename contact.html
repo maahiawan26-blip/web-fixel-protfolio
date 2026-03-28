@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="//cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        :root{
+            --bg-color: #1f242d;
+            --second-color: #323946;
+            --main-color: #72db34;
+            --white-color: #fff;
+            --disabled-color: #fff3;
+            --primary-color: #0c0c0cea;
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        /* Contact Info Section */
+        .contact-info{
+            background: var(--second-color);
+            padding: 30px;
+            border-radius: 10px;
+            color: var(--white-color);
+            box-shadow: 0 8px 20px var(--main-color);
+            width: 280px;
+        }
+
+        .contact-info h3{
+            color: var(--main-color);
+            margin-bottom: 20px;
+        }
+
+        .contact-info p{
+            margin: 15px 0;
+            font-size: 16px;
+        }
+
+        .contact-info i{
+            margin-right: 10px;
+            color: var(--main-color);
+            margin-top: 20px;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: var(--primary-color);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px var(--main-color);
+            width: 400px;
+            max-width: 100%;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 20px;
+            color:var(--main-color);
+        }
+
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid var(--main-color);
+            border-radius: 5px;
+            resize: none;
+            background: var(--second-color);
+            color: var(--white-color);
+        }
+
+        .contact-form button {
+            background: var(--main-color);
+            color: var(--primary-color);
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: var(--primary-color);
+            color: var(--main-color);
+            box-shadow: 0 0 1rem var(--main-color);
+        }
+
+        .success-message {
+            color: var(--main-color);
+            margin-top: 10px;
+            display: none;
+        }
+
+        /* 📱 Mobile Responsive */
+        @media (max-width: 768px){
+            .container{
+                flex-direction: row;
+                align-items: center;
+            }
+
+            .contact-form{
+                width: 100%;
+            }
+
+            .contact-info{
+                width: 100%;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+    <a href="#" class="logo">Web Pexel Studio</a>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+     <nav>
+            <a href="index.html" class="active">Services</a><i class=" fa-solid fa-chevron-down"></i>
+            <a href="solutions.html">Solutions</a><i class=" fa-solid fa-chevron-down"></i>
+            <a href="portfolio.html">Portfolio</a><i class=" fa-solid fa-chevron-down"></i>
+            <a href="#">contact us</a><i class=" fa-solid fa-chevron-down"></i>
+            <a href="about.html">About Us</a><i class=" fa-solid fa-chevron-down"></i>
+            <button id="contactBtn"><a href="contact.html"></a>contact Us</button>
+
+        </nav>
+    
+       
+</header>
+
+
+ 
+<div class="container">
+
+
+    <!-- Contact Info with Icons -->
+    <div class="contact-info">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-phone"></i>0328-2154270</p>
+        <p><i class="fas fa-envelope"></i>maahiawan26@gmail.com</p>
+        <p><i class="fas fa-location-dot"></i> Karachi, Pakistan</p>
+        
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" id="contactForm">
+        <h2>Contact Us</h2>
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit">Send Message</button>
+        <p class="success-message" id="successMessage">Your message has been sent!</p>
+    </form>
+    
+
+</div>
+
+
+<script>
+    const form = document.getElementById('contactForm');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        if(name === '' || email === '' || message === '') {
+            alert('Please fill all fields.');
+            return;
+        }
+
+        successMessage.style.display = 'block';
+        form.reset();
+
+        setTimeout(() => {
+            successMessage.style.display = 'none';
+        }, 3000);
+    });
+</script>
+
+</body>
+<script>
+const menuIcon = document.getElementById("menu-iocn");
+const nav = document.querySelector("nav");
+
+menuIcon.onclick = () => {
+    nav.classList.toggle("active");
+};
+</script>
+<script>
+  document.getElementById("contactBtn").addEventListener("click", function() {
+    window.location.href = "contact.html";
+  });
+</script>
+
+</html>
